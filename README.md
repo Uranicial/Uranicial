@@ -87,7 +87,7 @@
 ## ⏱️ 开发活动 Development Activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-13%20hrs%2025%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-14%20hrs%2034%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
@@ -116,15 +116,15 @@ Sunday                   121 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Text                     3 hrs 21 mins       █████████░░░░░░░░░░░░░░░░   35.79 % 
-Markdown                 3 hrs 9 mins        ████████░░░░░░░░░░░░░░░░░   33.58 % 
-Other                    1 hr 24 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.95 % 
-YAML                     1 hr                ███░░░░░░░░░░░░░░░░░░░░░░   10.72 % 
-Java                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.89 % 
+Markdown                 2 hrs 40 mins       █████████████░░░░░░░░░░░░   53.59 % 
+Text                     1 hr 5 mins         ██████░░░░░░░░░░░░░░░░░░░   22.06 % 
+Other                    27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.28 % 
+YAML                     25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 % 
+Java                     16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.44 % 
 ```
 
 
- Last Updated on 2026-12-06 06:56 UTC
+ Last Updated on 2026-12-07 07:30 UTC
 <!--END_SECTION:waka-->
 
 <!-- Footer -->
