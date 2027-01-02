@@ -89,8 +89,42 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-19%20hrs%2019%20mins-blue?style=flat)
 
+**I'm an Early 🐤** 
 
- Last Updated on 2027-01-01 06:14 UTC
+```text
+🌞 Morning                215 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.96 % 
+🌆 Daytime                846 commits         ████████████████░░░░░░░░░   62.81 % 
+🌃 Evening                225 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.70 % 
+🌙 Night                  61 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.53 % 
+```
+📅 **I'm Most Productive on Saturday** 
+
+```text
+Monday                   85 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.31 % 
+Tuesday                  80 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.94 % 
+Wednesday                245 commits         █████░░░░░░░░░░░░░░░░░░░░   18.19 % 
+Thursday                 239 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.74 % 
+Friday                   183 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.59 % 
+Saturday                 376 commits         ███████░░░░░░░░░░░░░░░░░░   27.91 % 
+Sunday                   139 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.32 % 
+```
+
+
+📊 **This Week I Spent My Time On** 
+
+```text
+🕑︎ Time Zone: Asia/Shanghai
+
+💬 Programming Languages: 
+Markdown                 2 hrs 19 mins       ███████████████████████░░   92.15 % 
+CSV/TSV                  3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.37 % 
+CSV                      3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.28 % 
+Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
+HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.81 % 
+```
+
+
+ Last Updated on 2027-01-02 05:41 UTC
 <!--END_SECTION:waka-->
 
 <!-- Footer -->
